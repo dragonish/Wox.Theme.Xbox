@@ -1,0 +1,10 @@
+*.md
+*.json
+*.wox-theme
+*.py
+docs/
+
+!README.md
+!theme.json
+!scripts/generate-store-pr.py
+!.agents/**
