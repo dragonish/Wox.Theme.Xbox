@@ -1,0 +1,190 @@
+{
+    "ThemeId": "44ab0514-b088-450e-b4af-5fdd5d62eeb0",
+    "ThemeName": "Xbox",
+    "Description": "i18n:theme_description",
+    "ThemeAuthor": "dragonish",
+    "Version": "1.0.0",
+    "MinWoxVersion": "2.4.5",
+    "SchemaVersion": 2,
+    "BaseBackgroundColor": "#000000",
+    "BaseTextColor": "#FFFFFF",
+    "BaseAccentColor": "#9BF00B",
+    "AppBackgroundColor": "transparent",
+    "AppBorderWidth": 0,
+    "AppBorderRadius": 0,
+    "AppPaddingTop": 4,
+    "AppPaddingRight": 8,
+    "AppPaddingBottom": 0,
+    "AppPaddingLeft": 8,
+    "QueryBoxBackgroundColor": "#000000",
+    "QueryBoxFontColor": "#FFFFFF",
+    "QueryBoxCursorColor": "#9BF00B",
+    "QueryBoxBorderRadius": 0,
+    "QueryBoxTextSelectionBackgroundColor": "#9BF00B",
+    "QueryBoxTextSelectionColor": "#000000",
+    "ResultItemTitleColor": "#FFFFFF",
+    "ResultItemSubTitleColor": "#8A8A8A",
+    "ResultItemTailTextColor": "#9BF00B",
+    "ResultItemBorderRadius": 0,
+    "ResultItemPaddingLeft": 13,
+    "ResultItemPaddingRight": 12,
+    "ResultItemHoverBackgroundColor": "#1A1A1A",
+    "ResultItemActiveBackgroundColor": "#107C10",
+    "ResultItemActiveTitleColor": "#FFFFFF",
+    "ResultItemActiveSubTitleColor": "#E6E6E6",
+    "ResultItemActiveTailTextColor": "#FFFFFF",
+    "ResultItemActiveIndicatorColor": "#9BF00B",
+    "ResultItemActiveIndicatorWidth": 4,
+    "ResultItemActiveIndicatorInsetLeft": 4,
+    "ResultItemActiveIndicatorInsetTop": 5,
+    "ResultItemActiveIndicatorInsetBottom": 5,
+    "ResultContainerPaddingTop": 8,
+    "ResultContainerPaddingBottom": 8,
+    "ToolbarBackgroundColor": "#000000",
+    "ToolbarBorderColor": "#3A3A3A",
+    "ToolbarFontColor": "#FFFFFF",
+    "ToolbarPrimaryFontColor": "#FFFFFF",
+    "ToolbarHotkeyBackgroundColor": "#000000",
+    "ToolbarHotkeyBorderColor": "#3A3A3A",
+    "ToolbarHotkeyFontColor": "#9BF00B",
+    "ToolbarPrimaryHotkeyBackgroundColor": "#9BF00B",
+    "ToolbarPrimaryHotkeyBorderColor": "#9BF00B",
+    "ToolbarPrimaryHotkeyFontColor": "#000000",
+    "PreviewBackgroundColor": "#000000",
+    "PreviewBorderColor": "#3A3A3A",
+    "PreviewBorderRadius": 0,
+    "PreviewSplitLineColor": "#3A3A3A",
+    "PreviewPropertyTitleColor": "#9BF00B",
+    "PreviewTagBackgroundColor": "#107C10",
+    "PreviewTagBorderColor": "#107C10",
+    "PreviewTagBorderRadius": 0,
+    "PreviewTagFontColor": "#FFFFFF",
+    "ActionContainerBackgroundColor": "#000000F2",
+    "ActionContainerBorderWidth": 0,
+    "ActionContainerBorderRadius": 4,
+    "ActionContainerDividerColor": "#3A3A3A",
+    "ActionContainerHeaderFontColor": "#9BF00B",
+    "ActionQueryBoxBackgroundColor": "#000000",
+    "ActionQueryBoxBorderRadius": 0,
+    "ActionItemFontColor": "#FFFFFF",
+    "ActionItemBorderRadius": 0,
+    "ActionItemHotkeyBackgroundColor": "#000000",
+    "ActionItemHotkeyBorderColor": "#3A3A3A",
+    "ActionItemHotkeyFontColor": "#9BF00B",
+    "ActionItemActiveBackgroundColor": "#9BF00B",
+    "ActionItemActiveFontColor": "#000000",
+    "ActionItemActiveHotkeyBackgroundColor": "#000000",
+    "ActionItemActiveHotkeyBorderColor": "#9BF00B",
+    "ActionItemActiveHotkeyFontColor": "#9BF00B",
+    "RefinementButtonBackgroundColor": "#000000",
+    "RefinementButtonBorderColor": "#3A3A3A",
+    "RefinementButtonFontColor": "#FFFFFF",
+    "RefinementButtonIconColor": "#FFFFFF",
+    "RefinementButtonHoverBackgroundColor": "#1A1A1A",
+    "RefinementButtonActiveBackgroundColor": "#107C10",
+    "RefinementButtonActiveBorderColor": "#107C10",
+    "RefinementButtonActiveFontColor": "#FFFFFF",
+    "RefinementButtonActiveIconColor": "#FFFFFF",
+    "RefinementButtonActiveHoverBackgroundColor": "#0D6B0D",
+    "GlanceFontColor": "#9BF00B",
+    "GlanceIconColor": "#9BF00B",
+    "AttentionFontColor": "#FFD800",
+    "AttentionIconColor": "#FFD800",
+    "OverlayBackgroundColor": "#000000",
+    "OverlayFontColor": "#FFFFFF",
+    "SuccessColor": "#9BF00B",
+    "WarningColor": "#FFD800",
+    "WarningTextColor": "#FFD800",
+    "ScrollbarThumbColor": "#107C10",
+    "ScrollbarThumbHoverColor": "#9BF00B",
+    "ScrollbarThumbActiveColor": "#9BF00B",
+    "ScrollbarBorderRadius": 0,
+    "Surfaces": {
+        "App": {
+            "ContentInsets": {
+                "Top": 28,
+                "Right": 28,
+                "Bottom": 28,
+                "Left": 28
+            },
+            "Frame": {
+                "Source": "assets/launcher-frame.png",
+                "Mode": "nineSlice",
+                "Slice": {
+                    "Top": 96,
+                    "Right": 96,
+                    "Bottom": 96,
+                    "Left": 96
+                },
+                "Insets": {
+                    "Top": 24,
+                    "Right": 24,
+                    "Bottom": 24,
+                    "Left": 24
+                }
+            }
+        },
+        "QueryBox": {
+            "Frame": {
+                "Source": "assets/query-frame.png",
+                "Mode": "nineSlice",
+                "Slice": {
+                    "Top": 12,
+                    "Right": 12,
+                    "Bottom": 12,
+                    "Left": 12
+                },
+                "Insets": {
+                    "Top": 6,
+                    "Right": 6,
+                    "Bottom": 6,
+                    "Left": 6
+                }
+            }
+        },
+        "ResultItemActive": {
+            "Frame": {
+                "Source": "assets/selected-frame.png",
+                "Mode": "nineSlice",
+                "Slice": {
+                    "Top": 12,
+                    "Right": 12,
+                    "Bottom": 12,
+                    "Left": 12
+                },
+                "Insets": {
+                    "Top": 6,
+                    "Right": 6,
+                    "Bottom": 6,
+                    "Left": 6
+                }
+            }
+        },
+        "ActionContainer": {
+            "Frame": {
+                "Source": "assets/action-frame.png",
+                "Mode": "nineSlice",
+                "Slice": {
+                    "Top": 12,
+                    "Right": 12,
+                    "Bottom": 12,
+                    "Left": 12
+                },
+                "Insets": {
+                    "Top": 6,
+                    "Right": 6,
+                    "Bottom": 6,
+                    "Left": 6
+                }
+            }
+        }
+    },
+    "I18n": {
+        "en_US": {
+            "theme_description": "Xbox Series style: black background, white text, Xbox green accents, and a near-square frame with a green top bar."
+        },
+        "zh_CN": {
+            "theme_description": "Xbox Series 风格：黑底、白色正文、Xbox 绿点缀，接近直角的外框配一条绿色顶边。"
+        }
+    }
+}
